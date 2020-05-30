@@ -47,7 +47,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "입출금 정보 출력 성공",
+    "message": "자동이체 정보 출력 성공",
     "data" : [
         {
         "date" : "2020년 05월 16일 토요일",
