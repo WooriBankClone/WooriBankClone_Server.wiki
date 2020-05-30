@@ -82,15 +82,15 @@
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다."
+    "message": "필요한 값이 없습니다"
 }
 ```
 
-- 서버 내부 오류
+- 존재하지 않는 idx 값 입력
 ```json
 {
-    "status": 500,
+    "status": 400,
     "success": false,
-    "message": "자동 이체 내역 조회 실패"
+    "message": "존재하지 않는 회원입니다."
 }
 ```
