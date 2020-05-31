@@ -1,7 +1,7 @@
 Welcome to the WooriBankClone_Server wiki!
 
 <br>
-✔BASE_URL :
+✔BASE_URL : 52.79.52.4:3000
 <br><br>
 
 
