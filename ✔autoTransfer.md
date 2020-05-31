@@ -47,7 +47,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "거래 내역 조회 성공",
+    "message": "자동이체 내역 조회 성공",
     "data": [
         {
             "date": "2020년 05월 16일 토요일",
