@@ -1,6 +1,6 @@
 | 메소드 | 경로 | 설명 |
 | :----: | :---: | :---: |
-| GET | user/moneyList | 최근 n개월 내 입출금 정보 출력 |
+| GET | /user/moneyList | 최근 n개월 내 입출금 정보 출력 |
 
 ### 
 ## Request Header
