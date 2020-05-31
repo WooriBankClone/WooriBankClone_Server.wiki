@@ -43,8 +43,8 @@
     "success": true,
     "message": "사용자 조회 성공",
     "data": {
-        "account": "222",
-        "balance": "123"
+        "account": "123-22-424324",
+        "balance": "280,000"
     }
 }
 ```
