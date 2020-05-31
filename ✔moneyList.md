@@ -31,16 +31,17 @@
 ### < Response Datatype >
 ```json
 {
-    "data" :
-    {
-        "moneylistIdx" : INT,
-        "flag" : INT,
-        "account" : STRING,
-        "sender" : STRING,
-        "money" : STRING,
-        "time" : STRING,
-        "balance" : STRING
-    }
+    "data" :[
+        {
+            "flag": INT,
+            "account": STRING,
+            "other": STRING,
+            "amount": STRING,
+            "balance": STRING,
+            "time": STRING,
+            "date": STRING
+        }
+    ]
 }
 ```
 
@@ -51,40 +52,52 @@
     "success": true,
     "message": "거래 내역 조회 성공",
     "data": [
-         {
-             "moneyListIdx": 0,
-             "flag": 0,
-             "account": "0000-123-111111",
-             "other": "현아",
-             "amount": "50,000",
-             "balance": "230,000",
-             "time": "15:36:13",
-             "date": "2020.05.30",
-             "userIdx": 0
-         },
-         {
-             "moneyListIdx": 1,
-             "flag": 1,
-             "account": "0000-321-222222",
-             "other": "세영",
-             "amount": "50,000",
-             "balance": "280,000",
-             "time": "17:12:57",
-             "date": "2020.05.30",
-             "userIdx": 0
-         },
-         {
-             "moneyListIdx": 2,
-             "flag": 2,
-             "account": "0000-456-777777",
-             "other": "우리",
-             "amount": "20,000",
-             "balance": "260,000",
-             "time": "18:00:34",
-             "date": "2020.05.31",
-             "userIdx": 0
-         }
-     ]
+        {
+            "flag": 0,
+            "account": "0000-123-111111",
+            "other": "현아",
+            "amount": "50,000",
+            "balance": "230,000",
+            "time": "15:36:13",
+            "date": "2019-06-30"
+        },
+        {
+            "flag": 1,
+            "account": "0000-321-222222",
+            "other": "세영",
+            "amount": "50,000",
+            "balance": "280,000",
+            "time": "17:12:57",
+            "date": "2019-07-13"
+        },
+        {
+            "flag": 2,
+            "account": "0000-456-777777",
+            "other": "우리",
+            "amount": "20,000",
+            "balance": "260,000",
+            "time": "18:00:34",
+            "date": "2020-01-28"
+        },
+        {
+            "flag": 1,
+            "account": "0000-456-777777",
+            "other": "아영",
+            "amount": "20,000",
+            "balance": "130,000",
+            "time": "12:23:34",
+            "date": "2020-03-17"
+        },
+        {
+            "flag": 2,
+            "account": "0011-333-777777",
+            "other": "현세",
+            "amount": "30,000",
+            "balance": "260,000",
+            "time": "18:00:34",
+            "date": "2020-05-03"
+        }
+    ]
 }
 ```
 
