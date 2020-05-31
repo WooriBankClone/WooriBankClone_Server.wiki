@@ -16,11 +16,17 @@
 
 ```json
 {
-  "userIdx": 0,
-  "periodFlag": INT
+  "userIdx": 0
 }
 ```
 * userIdx : 사용자 인덱스
+
+
+### ㅤ
+## Request Param
+```
+/:periodFlag : INT
+```
 * periodFlag : 기간 필터링을 위한 param (1,3,6,12 중 하나)
 
 
