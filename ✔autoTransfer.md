@@ -30,14 +30,14 @@
 ```json
 {
     "data" :{
-        "date" : STRING,
-        "flag" : INT,
-        "dueDate" : STRING,
-        "senderName" : STRING,
-        "account" : STRING,
-        "receiverName" : STRING,
-        "content" : STRING
-
+        "date": STRING,
+        "userName": STRING,
+        "userAccount": STRING,
+        "otherName": STRING,
+        "otherAccount": STRING,
+        "flag": INT,
+        "dueDate": STRING,
+        "content": STRING
     }
 }
 ```
@@ -47,29 +47,38 @@
 {
     "status": 200,
     "success": true,
-    "message": "자동이체 정보 출력 성공",
-    "data" : [
+    "message": "거래 내역 조회 성공",
+    "data": [
         {
-        "date" : "2020년 05월 16일 토요일",
-        "flag" : 0,
-        "dueDate" : "2020.02.04",
-        "userName" : "이희수",
-        "userAccount" : "43553-**-***902",
-        "otherName" : "김형호",
-        "otherAccount" : "016-21-0***",
-        "content" : "월세"
-
-    },
-    {
-        "date" : "2020년 05월 16일 토요일",
-        "flag" : 1,
-        "dueDate" : "2020.02.04",
-        "userName" : "이희수",
-        "userAccount" : "43553-**-***902",
-        "otherName" : "예스코",
-        "otherAccount" : "946-81-7***",
-        "content" : "전기세"
-    }
+            "date": "2020년 05월 16일 토요일",
+            "userName": "박세곤",
+            "userAccount": "123-**-424324",
+            "otherName": "김형호",
+            "otherAccount": "016-**-333333",
+            "flag": 0,
+            "dueDate": "2020.02.04",
+            "content": "월세"
+        },
+        {
+            "date": "2020년 05월 16일 토요일",
+            "userName": "박세곤",
+            "userAccount": "123-**-424324",
+            "otherName": "이희수",
+            "otherAccount": "945-**-131432",
+            "flag": 1,
+            "dueDate": "2020.02.04",
+            "content": "전기세"
+        },
+        {
+            "date": "2020년 05월 17일 일요일",
+            "userName": "박세곤",
+            "userAccount": "123-**-424324",
+            "otherName": "조현아",
+            "otherAccount": "233-**-645356",
+            "flag": 1,
+            "dueDate": "2020.02.13",
+            "content": "휴대폰요금"
+        }
     ]
 }
 ```
