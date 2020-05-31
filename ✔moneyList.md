@@ -1,6 +1,6 @@
 | 메소드 | 경로 | 설명 |
 | :----: | :---: | :---: |
-| GET | user/moneyList/:periodFlag | 최근 n개월 내 입출금 정보 출력 |
+| GET | user/moneyList | 최근 n개월 내 입출금 정보 출력 |
 
 ### 
 ## Request Header
@@ -16,18 +16,13 @@
 
 ```json
 {
-  "userIdx": 0
+  "userIdx": 0,
+  "periodFlag": INT
 }
 ```
 * userIdx : 사용자 인덱스
-
-
-### ㅤ
-## Request Param
-```
-/:periodFlag : INT
-```
 * periodFlag : 기간 필터링을 위한 param (1,3,6,12 중 하나)
+
 
 
 #### ㅤ
