@@ -1,6 +1,9 @@
 | 메소드 | 경로 | 설명 |
 | :----: | :---: | :---: |
-| GET | user/moneyList | 입출금 정보 출력 |
+| GET | user/moneyList/1 | 최근 1개월 내 입출금 정보 출력 |
+| GET | user/moneyList/3 | 최근 3개월 내 입출금 정보 출력 |
+| GET | user/moneyList/6 | 최근 6개월 내 입출금 정보 출력 |
+| GET | user/moneyList/12 | 최근 1년 내 입출금 정보 출력 |
 
 ### 
 ## Request Header
@@ -16,10 +19,12 @@
 
 ```json
 {
-  "userIdx": 0
+  "userIdx": 0,
+  "periodFlag": INT
 }
 ```
 * userIdx : 사용자 인덱스
+* periodFlag : 기간 필터링을 위한 param (1,3,6,12 중 하나)
 
 
 #### ㅤ
@@ -105,5 +110,14 @@
     "status": 400,
     "success": false,
     "message": "존재하지 않는 회원입니다."
+}
+```
+
+- 존재하지 않는 periodFlag 값 입력
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "존재하지 않는 기간 설정값입니다."
 }
 ```
