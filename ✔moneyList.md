@@ -13,23 +13,33 @@
 
 ### ㅤ
 ## Request Body
+#### 1) 1개월 내 거래 내역 확인
 
 ```json
 {
   "userIdx": 0,
   "periodFlag": 1
 }
+```
 
+#### 2) 3개월 내 거래 내역 확인
+```json
 {
   "userIdx": 0,
   "periodFlag": 3
 }
+```
 
+#### 3) 6개월 내 거래 내역 확인
+```json
 {
   "userIdx": 0,
   "periodFlag": 6
 }
+```
 
+#### 4) 1년 내 거래 내역 확인
+```json
 {
   "userIdx": 0,
   "periodFlag": 12
